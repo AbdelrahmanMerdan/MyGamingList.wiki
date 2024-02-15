@@ -20,7 +20,13 @@ Description.java is a source file that deals with getting game information. It h
 
 ####   1.2 Menus.java
 
-Menus.java is a source file that deals with displaying the menu as a graphical interface. It has one method, menus, which creates the menu which has a variety of information like "Home", "Friends", "Search", etc. 
+Menus.java is a source file that deals with displaying the menu as a graphical interface. It has one method, menus, which creates a menu which has a variety of information like "Home", "Friends", "Search", etc. 
+
+####   1.3 GUI.java
+
+GUI.java is a source file that deals with displaying the common style between each of our different pages. It has one method, GUI, which defines the basic GUI object that holds all the common features that each of the pages will contain.
+
+
 
 
 
