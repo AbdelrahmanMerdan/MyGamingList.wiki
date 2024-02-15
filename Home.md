@@ -18,6 +18,10 @@ Table of contents:
 
 Description.java is a source file that deals with getting game information. It has two methods main, and getId. In the main method, we create an HTTP object that sends the request to get the game specified to the API. From there, the getId method handles the request and receives a string body which contains the game information. 
 
+####   1.2 Menus.java
+
+Menus.java is a source file that deals with displaying the menu as a graphical interface. It has one method, menus, which creates the menu which has a variety of information like "Home", "Friends", "Search", etc. 
+
 
 
 
