@@ -26,6 +26,10 @@ Menus.java is a source file that deals with displaying the menu as a graphical i
 
 GUI.java is a source file that deals with displaying the common style between each of our different pages. It has one method, GUI, which defines the basic GUI object that holds all the common features that each of the pages will contain.
 
+####   1.4 GUIStore.java
+
+GUIStore.java is a source file that stores all the components of the GUI in panels and creates, sets the default values, and displays them as a GUI. Things include, "Most Played", "Highest Rated", etc. 
+
 
 
 
