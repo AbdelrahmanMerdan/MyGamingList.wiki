@@ -12,7 +12,7 @@ Table of contents:
 
 ***
 
-##1: Major Source Files;
+## 1: Major Source Files;
 
 ####   1.1 Description.java
 
