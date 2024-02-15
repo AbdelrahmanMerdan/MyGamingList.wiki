@@ -52,6 +52,8 @@ External components include the Game classes. More specifically the only class a
 
 ## 4; Sketch
 
+Based on the internal and external components
+
 ***
 
           
