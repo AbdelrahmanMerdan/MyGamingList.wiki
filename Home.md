@@ -40,6 +40,10 @@ No files are currently stored under a package yet since there haven't been any d
 
 ## 3: Architecture
 
+## 1.1 Internal Components
+
+## 1.2 External Components
+
 ***
 
 ## 4; Sketch
