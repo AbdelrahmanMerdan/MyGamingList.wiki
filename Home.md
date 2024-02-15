@@ -1,4 +1,4 @@
-MyGamingList Wiki
+MyGamingList Wiki Version 1.0 (Itr 0 & 1) 
 
 Table of contents:
 
