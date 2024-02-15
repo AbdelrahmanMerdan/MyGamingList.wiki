@@ -4,10 +4,10 @@
 
 ## Table of contents:
 
- 1: Major Source Files
- 2: Packages  
- 3: Architecture
- 4: Sketch
+1. Major Source Files
+1. Packages  
+1. Architecture
+1. Sketch
 
 
 ***
