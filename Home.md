@@ -34,6 +34,8 @@ GUIStore.java is a source file that stores all the components of the GUI in pane
 
 ## 2: Packages
 
+No files are currently stored under a package yet since there haven't been any dependencies integrated yet.
+
 ***
 
 ## 3: Architecture
