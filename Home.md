@@ -41,7 +41,12 @@ No files are currently stored under a package yet since there haven't been any d
 ## 3: Architecture
 
 ####  1.1 Internal Components
+
+Internal Components include the GUI, User and Game classes. More specifically the classes include but may not be limited to GUIStore.java, GUI.java, Menus.java, and Description.java.
+
 ####  1.2 External Components
+
+External components include the Game classes. More specifically the only class as of now that uses external dependencies like an API is the Description.java which makes a call to Steams Rapid API. 
 
 ***
 
