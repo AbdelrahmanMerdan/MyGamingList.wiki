@@ -38,9 +38,9 @@ TestGame.java is a source file that deals with testing the class of Game.java.
 
 ## 2: Packages
 
-#### scr
+#### src
 
-scr is a package that holds all of the files that are not the test cases. This includes Review.java, TopReleases.java, MostPlayed.java, and Game.java.
+src is a package that holds all of the files that are not the test cases. This includes Review.java, TopReleases.java, MostPlayed.java, and Game.java.
 
 #### test
 
