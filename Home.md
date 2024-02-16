@@ -46,7 +46,7 @@ Internal Components include the GUI, User and Game classes. More specifically th
 
 ####  1.2 External Components
 
-External components include the Game classes. More specifically the only class as of now that uses external dependencies like an API is the Description.java which makes a call to Steams Rapid API. 
+External components include the lib folder, which includes a json jar file. This is the file that contains the API we use to get games into our database. So far, the Game class uses the lib but other classes also use the information contained in the game class - like the GUI classes to display the information which the game class processed from the external library.
 
 ***
 
