@@ -30,6 +30,10 @@ GUI.java is a source file that deals with displaying the common style between ea
 
 GUIStore.java is a source file that stores all the components of the GUI in panels and creates, sets the default values, and displays them as a GUI. Things include, "Most Played", "Highest Rated", etc. 
 
+####   1.5 TestGame.java
+
+TestGame.java is a source file that deals with testing the class of Game.java. 
+
 ***
 
 ## 2: Packages
