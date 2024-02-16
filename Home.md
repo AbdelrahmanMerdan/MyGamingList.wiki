@@ -16,7 +16,7 @@
 
 ####   1.1 Game.java
 
-Game.java is a source file that deals with getting game information. It has multiple methods including a constructor, and initializing the various fields of the game object. In the constructor, Game, we call the Steam Web API which handles the request to get a game based on the ID given and from there we set the various fields to that of the game requested.  
+Game.java is a source file that deals with getting game information. It has multiple methods including a constructor, and initializing the various fields of the game object. In the constructor, Game, we call the API which handles the request to get a game based on the ID given and from there we set the various fields to that of the game requested.  
 
 ####   1.2 MostPlayed.java
 
