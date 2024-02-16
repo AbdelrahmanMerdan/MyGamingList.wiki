@@ -14,9 +14,9 @@
 
 ## 1: Major Source Files;
 
-####   1.1 Description.java
+####   1.1 Game.java
 
-Description.java is a source file that deals with getting game information. It has two methods main, and getId. In the main method, we create an HTTP object that sends the request to get the game specified to the API. From there, the getId method handles the request and receives a string body which contains the game information. 
+Game.java is a source file that deals with getting game information. It has multiple methods including a constructor, and initializing the various fields of the game object. In the constructor, Game, we call the API which handles the request to get a game based on the ID given and from there we set the various fields to that of the game requested  
 
 ####   1.2 Menus.java
 
