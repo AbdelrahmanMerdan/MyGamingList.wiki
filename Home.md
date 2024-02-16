@@ -52,11 +52,11 @@ test is a package that holds one file - TestGame.java.
 
 ####  1.1 Internal Components
 
-Internal Components include the GUI, User and Game classes. More specifically the classes include but may not be limited to GUIStore.java, GUI.java, Menus.java, and Description.java.
+Internal Components include the classes in the packages of src, and test. 
 
 ####  1.2 External Components
 
-External components include the lib folder, which includes a json jar file. This is the file that contains the API we use to get games into our database. So far, the Game class uses the lib but other classes also use the information contained in the game class - like the GUI classes to display the information which the game class processed from the external library.
+External components include the lib folder, which includes a json jar file. This file contains the API we use to get games into our database. So far, all the classes inside the src and test folder use the library for their purposes. 
 
 ***
 
