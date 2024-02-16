@@ -18,17 +18,17 @@
 
 Game.java is a source file that deals with getting game information. It has multiple methods including a constructor, and initializing the various fields of the game object. In the constructor, Game, we call the API which handles the request to get a game based on the ID given and from there we set the various fields to that of the game requested  
 
-####   1.2 Menus.java
+####   1.2 MostPlayed.java
 
-Menus.java is a source file that deals with displaying the menu as a graphical interface. It has one method, menus, which creates a menu which has a variety of information like "Home", "Friends", "Search", etc. 
+MostPlayed.java is a source file that deals with getting the most played games in our database. It works similar to Game.java when it comes to calling the API to handle the request to get the most played games.
 
-####   1.3 GUI.java
+####   1.3 TopReleases.java
 
-GUI.java is a source file that deals with displaying the common style between each of our different pages. It has one method, GUI, which defines the basic GUI object that holds all the common features that each of the pages will contain.
+TopReleases.java is a source file that deals with getting the top-released games in our database. It works similarly to Game.java when it comes to calling the API to handle the request to get the top released games.
 
-####   1.4 GUIStore.java
+####   1.4 Review.java
 
-GUIStore.java is a source file that stores all the components of the GUI in panels and creates, sets the default values, and displays them as a GUI. Things include, "Most Played", "Highest Rated", etc. 
+Review.java is a source file that focuses on leaving reviews on the application. Where a user can go to a game and then leave a review for the game on the page. The file is a work in progress as it is for iteration 2.
 
 ####   1.5 TestGame.java
 
