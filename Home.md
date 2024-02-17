@@ -40,11 +40,11 @@ TestGame.java is a source file that deals with testing the class of Game.java.
 
 #### src
 
-src is a package that holds all of the files that are not the test cases. This includes Review.java, TopReleases.java, MostPlayed.java, and Game.java.
+src is a package that holds all of the files that are not the test cases. This includes Review.java, PopReleases.java, MostPlayed.java, and Game.java.
 
 #### test
 
-test is a package that holds one file - TestGame.java.
+test is a package that holds all the JUnit Test files. This includes TestGame.java, TestMostPlayedPopReleases.java.
 
 ***
 
