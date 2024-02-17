@@ -30,9 +30,9 @@ PopReleases.java is a source file that deals with getting the the most popular r
 
 Review.java is a source file that focuses on leaving reviews on the application. Where a user can go to a game and then leave a review for the game on the page. The file is a work in progress as it is for iteration 2.
 
-####   1.5 TestGame.java
+####   1.5 Main.java
 
-TestGame.java is the main project file directly driving the gui.
+Main.java is the main project file directly driving the gui.
 
 ####   1.6 TestMostPlayedPopReleases.java
 
