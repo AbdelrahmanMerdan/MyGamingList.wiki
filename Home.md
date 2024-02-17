@@ -24,7 +24,7 @@ MostPlayed.java is a source file that deals with getting the most played games o
 
 ####   1.3 PopReleases.java
 
-PopReleases.java is a source file that deals with getting the the most popular release games on Steam via the Steam Web API. This actead as another stub database, however calling the API to retrieve this information is inconsistent and unreliable. Therefore, this program will not use this class for now. 
+PopReleases.java is a source file that deals with getting the the most popular release games on Steam via the Steam Web API. This will act as another stub database. 
 
 ####   1.4 Review.java
 
