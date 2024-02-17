@@ -68,6 +68,8 @@ External components include the lib folder, which includes a json jar file. This
 
 Based on the internal and external components
 
+![architectureSketch](https://github.com/AbdelrahmanMerdan/MyGamingList/assets/158077739/fab02389-f7f1-4981-b437-1a491c96bbf8)
+
 ***
 
           
