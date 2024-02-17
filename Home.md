@@ -32,11 +32,23 @@ Review.java is a source file that focuses on leaving reviews on the application.
 
 ####   1.5 TestGame.java
 
-TestGame.java is a source file that deals with testing the Game class.
+TestGame.java is the main project file directly driving the gui.
 
 ####   1.6 TestMostPlayedPopReleases.java
 
 TestMostPlayedPopReleases.java is a source file that deals with testing the classes of MostPlayed and PopReleases.  
+
+####   1.7 GUIMain.java
+
+GUIMain.java is the main GUI driver, managing the java frame, the classes GUIMainMenu and GUIGame, and the program header
+
+####   1.8 GUIMainMenu.java
+
+GUIMainMenu.java is a source file that deals with everything in the main menu
+
+####   1.9 GUIGame.java
+
+GUIGame.java is a source file that deals with everything in the game page
 
 ***
 
