@@ -12,7 +12,7 @@
 
 ***
 
-## 1: Major Source Files;
+## 1: Source Files;
 
 ####   1.1 Game.java
 
@@ -32,7 +32,11 @@ Review.java is a source file that focuses on leaving reviews on the application.
 
 ####   1.5 TestGame.java
 
-TestGame.java is a source file that deals with testing the class of Game.java. 
+TestGame.java is a source file that deals with testing the Game class.
+
+####   1.6 TestMostPlayedPopReleases.java
+
+TestMostPlayedPopReleases.java is a source file that deals with testing the classes of MostPlayed and PopReleases.  
 
 ***
 
