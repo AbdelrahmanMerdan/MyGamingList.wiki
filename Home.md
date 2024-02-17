@@ -20,11 +20,11 @@ Game.java is a source file that deals with getting game information. It has mult
 
 ####   1.2 MostPlayed.java
 
-MostPlayed.java is a source file that deals with getting the most played games on Steam via the Steam Web API. This will act as a stub database. 
+MostPlayed.java is a source file that has the most played games on Steam which was obtained via the Steam Web API. This will act as a stub database. 
 
 ####   1.3 PopReleases.java
 
-PopReleases.java is a source file that deals with getting the the most popular release games on Steam via the Steam Web API. This will act as another stub database. 
+PopReleases.java is a source file that has most popular release games on Steam which was obtained via the Steam Web API. This will act as another stub database. 
 
 ####   1.4 Review.java
 
