@@ -15,41 +15,33 @@
 
 ####   1.1 Game.java
 
-Game.java is a source file that deals with getting game information. It has multiple methods including a constructor, and initializing the various fields of the game object. In the constructor, Game, we call the Steam web API which handles the request to get a game based on the ID given and from there we set the various fields to that of the game requested.  
+Game.java is a source file that deals with game information. Our class Game acts as a POJO where we just initialize and set the fields of the game. 
 
 ####   1.2 MostPlayed.java
 
-MostPlayed.java is a source file that has 10 of the most played games on Steam which was obtained via the Steam Web API. This will act as a stub database. 
+MostPlayed.java is a source file that has 10 of the most played games on Steam which was obtained via the Steam Web API. We have updated the file to call our database as well.
 
 ####   1.3 PopReleases.java
 
-PopReleases.java is a source file that has 10 of the most popular released games on Steam which was obtained via the Steam Web API. This will act as another stub database. 
+PopReleases.java is a source file that has 10 of the most popular released games on Steam which was obtained via the Steam Web API. We have updated the file to call our database as well.
 
-####   1.4 Review.java
-
-Review.java is a source file that focuses on leaving reviews on the application. Where a user can go to a game and then leave a review for the game on the page. The file is a work in progress as it is for iteration 2.
-
-####   1.5 Main.java
+####   1.4 Main.java
 
 Main.java is the main project file directly driving the gui.
 
-####   1.6 TestMostPlayedPopReleases.java
-
-TestMostPlayedPopReleases.java is a source file that deals with testing the classes of MostPlayed and PopReleases.  
-
-####   1.7 GUIMain.java
+####   1.5 GUIMain.java
 
 GUIMain.java is the main GUI driver, managing the java frame, the classes GUIMainMenu and GUIGame, and the program header.
 
-####   1.8 GUIMainMenu.java
+####   1.6 GUIMainMenu.java
 
 GUIMainMenu.java is a source file that deals with everything in the main menu.
 
-####   1.9 GUIGame.java
+####   1.7 GUIGame.java
 
 GUIGame.java is a source file that deals with everything in the game page.
 
-####   1.9.1 Database.java
+####   1.8. Database.java
 
 Database.java is a file inside the database folder that contains the database of games that we use for our application. It includes methods that can get a game inside the database, update various game information and add a game to our database.  
 
