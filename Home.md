@@ -67,7 +67,7 @@ test is a package that holds all the JUnit Test files. This includes TestGame.ja
 
 #### database
 
-database is a package that holds the database functionality when it comes to adding, modifying, and accessing games in our application. The package includes Database.java
+database is a package that holds the database functionality when it comes to adding, modifying, and accessing games in our application. The package includes Database.java.
 
 ***
 
@@ -75,11 +75,11 @@ database is a package that holds the database functionality when it comes to add
 
 ####  1.1 Internal Components
 
-Internal Components include the classes in the packages of src, and test in addition to the Database.java class inside the database 
+Internal Components include the classes in the packages of src, and test in addition to the Database.java class inside the database.
 
 ####  1.2 External Components
 
-External components include the lib folder, which includes a json jar file. This file contains the API we use to get games into our database. So far, all the classes inside the src and test folder use the library for their purposes. 
+External components include the lib folder, which is composed of 3 main groups, the testing jars for testing purposes, the Jackson jars for our API, and the MongoDB jars which compose our database.
 
 ***
 
