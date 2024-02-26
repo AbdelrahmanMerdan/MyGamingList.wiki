@@ -77,7 +77,7 @@ External components include the lib folder, which is composed of 3 main groups, 
 
 ## 4: Sketch
 
-Based on the internal and external components
+Based on the internal and external components of ver 1.0
 
 ![architectureSketch](https://github.com/AbdelrahmanMerdan/MyGamingList/assets/158077739/fab02389-f7f1-4981-b437-1a491c96bbf8)
 
