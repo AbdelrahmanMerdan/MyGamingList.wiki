@@ -1,4 +1,4 @@
-# MyGamingList Wiki Version 1.0 (Itr 0 & 1) 
+# MyGamingList Wiki Version 2.0 (Itr 0 & 1 & 2) 
 
 ***
 
@@ -8,7 +8,6 @@
 1. Packages  
 1. Architecture
 1. Sketch
-
 
 ***
 
@@ -40,15 +39,19 @@ TestMostPlayedPopReleases.java is a source file that deals with testing the clas
 
 ####   1.7 GUIMain.java
 
-GUIMain.java is the main GUI driver, managing the java frame, the classes GUIMainMenu and GUIGame, and the program header
+GUIMain.java is the main GUI driver, managing the java frame, the classes GUIMainMenu and GUIGame, and the program header.
 
 ####   1.8 GUIMainMenu.java
 
-GUIMainMenu.java is a source file that deals with everything in the main menu
+GUIMainMenu.java is a source file that deals with everything in the main menu.
 
 ####   1.9 GUIGame.java
 
-GUIGame.java is a source file that deals with everything in the game page
+GUIGame.java is a source file that deals with everything in the game page.
+
+####   1.9.1 Database.java
+
+Database.java is a file inside the database folder that contains the database of games that we use for our application. It includes methods that can get a game inside the database, update various game information and add a game to our database.  
 
 ***
 
@@ -56,11 +59,15 @@ GUIGame.java is a source file that deals with everything in the game page
 
 #### src
 
-src is a package that holds all of the files that are not the test cases. This includes Review.java, PopReleases.java, MostPlayed.java, and Game.java.
+src is a package that holds the majority of our files for application use. This includes quite a bit of files which include Review.java, PopReleases.java, MostPlayed.java, Game.java, Main.java, GUIGame.java, GUIMain.java, and GUIMainMenu.java.
 
 #### test
 
-test is a package that holds all the JUnit Test files. This includes TestGame.java, TestMostPlayedPopReleases.java.
+test is a package that holds all the JUnit Test files. This includes TestGame.java, TestDatabase.java, and TestMostPlayedPopReleases. 
+
+#### database
+
+database is a package that holds the database functionality when it comes to adding, modifying, and accessing games in our application. The package includes Database.java
 
 ***
 
@@ -68,7 +75,7 @@ test is a package that holds all the JUnit Test files. This includes TestGame.ja
 
 ####  1.1 Internal Components
 
-Internal Components include the classes in the packages of src, and test. 
+Internal Components include the classes in the packages of src, and test in addition to the Database.java class inside the database 
 
 ####  1.2 External Components
 
