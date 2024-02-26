@@ -15,19 +15,19 @@
 
 ####   1.1 Game.java
 
-Game.java is a source file that deals with game information. Our class Game acts as a POJO where we just initialize and set the fields of the game. 
+Game.java is a source file that deals with game information. It is a POJO class, that allows us to convert the game info from our database to an object. 
 
 ####   1.2 MostPlayed.java
 
-MostPlayed.java is a source file that has 10 of the most played games on Steam which was obtained via the Steam Web API. We have updated the file to call our database as well.
+MostPlayed.java is a source file that uses the Steam Web API to get IDs of the most played games. It then uses our database to get the information of the game.
 
 ####   1.3 PopReleases.java
 
-PopReleases.java is a source file that has 10 of the most popular released games on Steam which was obtained via the Steam Web API. We have updated the file to call our database as well.
+PopReleases.java is a source file that that uses the Steam Web API to get IDs of the most popular released games. It then uses our database to get the information of the game.
 
 ####   1.4 Main.java
 
-Main.java is the main project file directly driving the gui.
+Main.java is the main project file directly driving the GUI.
 
 ####   1.5 GUIMain.java
 
