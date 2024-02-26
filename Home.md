@@ -75,7 +75,7 @@ External components include the lib folder, which is composed of 3 main groups, 
 
 ***
 
-## 4; Sketch
+## 4: Sketch
 
 Based on the internal and external components
 
