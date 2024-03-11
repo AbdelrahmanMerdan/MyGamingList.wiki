@@ -43,7 +43,23 @@ GUIGame.java is a source file that deals with everything in the game page.
 
 ####   1.8. Database.java
 
-Database.java is a file inside the database folder that contains the database of games that we use for our application. It includes methods that can get a game inside the database, update various game information and add a game to our database.  
+Database.java is an interface that has all fields required to connect to our live database.
+
+####   1.81. StubDatabase.java
+
+StubDatabase.java is an interface that has all fields required to connect to our stub database.
+
+####   1.82. GameData.java
+
+GameData.java has the necessary methods that allows us to grab, add, and/or modify game data stored in our live database.
+
+####   1.83. StubGameData.java
+
+A subclass to GameData.java that allows us to grab/modify the game data stored in our stub database.
+
+####   1.84. UserImpl.java
+
+UserImpl.java has the necessary that allows us to grab, add, and/or modify user data stored in our live database. 
 
 ####   1.9. User.java
 
