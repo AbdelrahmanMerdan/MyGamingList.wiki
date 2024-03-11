@@ -1,4 +1,4 @@
-# MyGamingList Wiki Version 2.0 (Itr 0 & 1 & 2) 
+# MyGamingList Wiki Version 2.5 (Itr 0 & 1 & 2) 
 
 ***
 
