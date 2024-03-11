@@ -45,6 +45,10 @@ GUIGame.java is a source file that deals with everything in the game page.
 
 Database.java is a file inside the database folder that contains the database of games that we use for our application. It includes methods that can get a game inside the database, update various game information and add a game to our database.  
 
+####   1.9. User.java
+
+User.java is a file that deals with the creation of a user object in our application which comes equipped with the username and password fields.
+
 ***
 
 ## 2: Packages
