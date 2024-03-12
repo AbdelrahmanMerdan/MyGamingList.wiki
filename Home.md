@@ -99,7 +99,7 @@ External components include the lib folder, which is composed of 3 main groups, 
 
 Based on the internal and external components of ver 1.0
 
-![architectureSketch](https://github.com/AbdelrahmanMerdan/MyGamingList/assets/158077739/fab02389-f7f1-4981-b437-1a491c96bbf8)
+![architectureSketch](https://github.com/AbdelrahmanMerdan/MyGamingList/blob/LoginReview_Test/Documents/(New)%20architectureSketch)
 
 ***
 
