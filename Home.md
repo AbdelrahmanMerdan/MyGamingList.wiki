@@ -71,7 +71,7 @@ User.java is a file that deals with the creation of a user object in our applica
 
 #### src
 
-src is a package that holds the majority of our files for application use. This includes quite a bit of files which include Review.java, PopReleases.java, MostPlayed.java, Game.java, Main.java, GUIGame.java, GUIMain.java, and GUIMainMenu.java.
+src is a package that holds the majority of our files for application use. This includes quite a bit of files which include Review.java, PopReleases.java, MostPlayed.java, Game.java, Main.java, GUIGame.java, GUIMain.java, and GUIMainMenu.java for starters. Since our last release we have added in more classes and new GUI to expand our application, like User.java, and Review.java, which deal with user objects and making comments and reviews about a game.
 
 #### test
 
@@ -79,7 +79,7 @@ test is a package that holds all the JUnit Test files. This includes TestGame.ja
 
 #### database
 
-database is a package that holds the database functionality when it comes to adding, modifying, and accessing games in our application. The package includes Database.java.
+database is a package that holds the database functionality when it comes to adding, modifying, and accessing games in our application. The package includes Database.java., GameData.java, StubDatabase.java, StubGameData.java, and UsersImpl.java.
 
 ***
 
