@@ -1,4 +1,4 @@
-# MyGamingList Wiki Version 2.5 (Itr 0 & 1 & 2) 
+# MyGamingList Wiki Version 2.7 (Itr 0 & 1 & 2) 
 
 ***
 
@@ -87,17 +87,17 @@ database is a package that holds the database functionality when it comes to add
 
 ####  1.1 Internal Components
 
-Internal Components include the classes in the packages of src, and test in addition to the Database.java class inside the database.
+Internal Components include the classes in the packages of src, and test in addition to the database classes inside the database.
 
 ####  1.2 External Components
 
-External components include the lib folder, which is composed of 3 main groups, the testing jars for testing purposes, the Jackson jars for our API, and the MongoDB jars which compose our database.
+External components include the lib folder, which is composed of 3 main groups, the testing jars for testing purposes, the Jackson jars for our API, and the MongoDB jars which compose our database. This hasn't changed since Itr 1 but we have included new databases like stub and user.
 
 ***
 
 ## 4: Sketch
 
-Based on the internal and external components of ver 1.0
+Based on the internal and external components of ver 1.0 - newly adapted to match our new application 
 
 ![architectureSketch](https://github.com/AbdelrahmanMerdan/MyGamingList/blob/LoginReview_Test/Documents/(New)%20architectureSketch)
 
