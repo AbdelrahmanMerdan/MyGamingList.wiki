@@ -75,7 +75,7 @@ src is a package that holds the majority of our files for application use. This 
 
 #### test
 
-test is a package that holds all the JUnit Test files. This includes TestGame.java, TestDatabase.java, and TestMostPlayedPopReleases. 
+test is a package that holds all the JUnit Test files. This includes TestGame.java, TestDatabase.java, TestMostPlayedPopReleases, TestReview.java, and TestUsersImpl.java which have been split up into unit testing and integration test folders as needed.
 
 #### database
 
@@ -97,7 +97,7 @@ External components include the lib folder, which is composed of 3 main groups, 
 
 ## 4: Sketch
 
-Based on the internal and external components of ver 1.0 - newly adapted to match our new application 
+Based on the internal and external components of ver 1.0 - newly adapted to match our new application.
 
 ![architectureSketch](https://github.com/AbdelrahmanMerdan/MyGamingList/blob/LoginReview_Test/Documents/(New)%20architectureSketch)
 
