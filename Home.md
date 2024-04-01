@@ -167,7 +167,7 @@ External components include the lib folder, which is composed of 3 main groups, 
 
 Based on the internal and external components of ver 1.0 - newly adapted to match our new application.
 
-![architectureSketch](https://github.com/AbdelrahmanMerdan/MyGamingList/blob/LoginReview_Test/Documents/(New)%20architectureSketch)
+![architectureSketch](https://github.com/AbdelrahmanMerdan/MyGamingList/blob/LoginReview_Test/Documents/(Final)%20architectureSketch)
 
 ***
 
